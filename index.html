@@ -1,0 +1,332 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bornga — Original Korean Taste</title>
+  <meta name="description" content="Bornga - Authentic Korean BBQ experience. Premium cuts, heritage marinades, modern fine dining. Book your table today.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Syncopate:wght@400;700&family=Inter:wght@300;400;500;600&family=DM+Sans:ital,wght@0,400;0,500;0,700;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="loading">
+
+  <!-- ========== PRELOADER ========== -->
+  <div class="preloader" id="preloader">
+    <div class="preloader-brand">BORNGA</div>
+    <div class="preloader-bar-track">
+      <div class="preloader-bar"></div>
+    </div>
+  </div>
+
+  <!-- ========== CURSOR GLOW ========== -->
+  <div class="cursor-glow" id="cursorGlow"></div>
+
+  <!-- ========== NAVIGATION ========== -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-brand">
+        <span class="brand-name">BORNGA</span>
+        <span class="brand-tagline">ORIGINAL KOREAN TASTE</span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation">
+        <span></span><span></span><span></span>
+      </button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#story">Our Story</a></li>
+        <li><a href="#menu">Menu</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li class="nav-dropdown" id="locationDropdown">
+          <a href="#location" class="dropdown-trigger">
+            Location
+            <svg width="10" height="6" viewBox="0 0 10 6" fill="none"><path d="M1 1L5 5L9 1" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg>
+          </a>
+          <ul class="dropdown-menu">
+            <li><a href="#" class="active" data-city="melbourne">Melbourne</a></li>
+            <li><a href="#" data-city="sydney">Sydney</a></li>
+            <li><a href="#" data-city="rhodes">Rhodes</a></li>
+            <li><a href="#" data-city="brisbane">Brisbane</a></li>
+          </ul>
+        </li>
+        <li><a href="#gallery">Gallery</a></li>
+      </ul>
+
+      <a href="#booking" class="nav-cta">Book a Table</a>
+    </div>
+  </nav>
+
+  <!-- ========== HERO SECTION ========== -->
+  <section class="hero" id="hero">
+    <div class="hero-video-wrap">
+      <video class="hero-video" autoplay muted loop playsinline poster="assets/hero-poster.jpg">
+        <source src="assets/hero-video.mp4" type="video/mp4">
+      </video>
+      <div class="hero-overlay"></div>
+    </div>
+    <canvas class="hero-embers" id="emberCanvas"></canvas>
+    <div class="hero-content">
+      <h1 class="hero-title">
+        THE ART OF<br>KOREAN BBQ
+        <span class="line-accent"></span>
+      </h1>
+      <p class="hero-subtitle">Authentic heritage meets modern culinary craftsmanship.</p>
+      <div class="hero-actions">
+        <a href="#booking" class="btn btn-primary">Reserve Your Table</a>
+        <a href="#menu" class="btn btn-ghost">Explore Our Menu</a>
+      </div>
+    </div>
+    <div class="hero-scroll-indicator">
+      <span>Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ========== OUR STORY ========== -->
+  <section class="story" id="story">
+    <div class="story-container">
+      <div class="story-text">
+        <span class="section-label">Our Story</span>
+        <h2 class="section-title">A Legacy of<br>Fire & Flavor</h2>
+        <div class="story-details">
+          <div class="story-block">
+            <h3>Heritage</h3>
+            <p>Bornga was born from a singular vision — to bring the soul of Korean charcoal grilling to the world stage. Rooted in generations of culinary tradition, every flame we light carries the weight of centuries-old techniques perfected in the kitchens of Seoul.</p>
+          </div>
+          <div class="story-block">
+            <h3>Global Prestige</h3>
+            <p>From our first grill to a constellation of premium locations across Australia, Bornga has earned its place among the most respected names in Korean dining. Our longevity is built on an unwavering commitment to authenticity and innovation.</p>
+          </div>
+          <div class="story-block">
+            <h3>Premium Supply Chain</h3>
+            <p>We source only elite Wagyu and Hanwoo beef cuts, hand-selected from heritage farms. Our signature house marinades — fermented in-house over months — transform premium ingredients into unforgettable experiences. Every plate tells a story of provenance.</p>
+          </div>
+        </div>
+      </div>
+      <div class="story-visual">
+        <div class="story-image-container">
+          <img src="assets/story-image.jpg" alt="Premium Korean BBQ meat sizzling over charcoal" class="story-image" loading="lazy">
+          <div class="story-image-accent"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== MENU SECTION ========== -->
+  <section class="menu-section" id="menu">
+    <div class="menu-container">
+      <span class="section-label">The Menu</span>
+      <h2 class="section-title">Curated for<br>Connoisseurs</h2>
+
+      <div class="menu-tabs" id="menuTabs">
+        <button class="menu-tab active" data-tab="all">All</button>
+        <button class="menu-tab" data-tab="premium">Premium BBQ</button>
+        <button class="menu-tab" data-tab="specials">House Specials</button>
+        <button class="menu-tab" data-tab="drinks">Cocktails & Soju</button>
+      </div>
+
+      <div class="menu-grid" id="menuGrid">
+        <!-- Cards injected by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== EXPERIENCE SECTION ========== -->
+  <section class="experience" id="experience">
+    <div class="experience-container">
+      <span class="section-label">The Experience</span>
+      <h2 class="section-title">More Than<br>A Meal</h2>
+      <div class="experience-grid">
+        <div class="exp-card">
+          <div class="exp-icon">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="24" cy="24" r="20"/><path d="M24 12v12l8 8"/></svg>
+          </div>
+          <h3>Live Charcoal Grill</h3>
+          <p>Each table features a premium built-in charcoal grill, letting you control the heat and savor the theatre of Korean BBQ.</p>
+        </div>
+        <div class="exp-card">
+          <div class="exp-icon">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 36V20a12 12 0 0124 0v16"/><path d="M8 36h32"/><circle cx="24" cy="14" r="4"/></svg>
+          </div>
+          <h3>Premium Soju Bar</h3>
+          <p>Our curated selection features rare Korean sojus, craft cocktails, and traditional makgeolli — perfectly paired with every dish.</p>
+        </div>
+        <div class="exp-card">
+          <div class="exp-icon">
+            <svg viewBox="0 0 48 48" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 24C6 12 16 4 24 4s18 8 18 20-10 20-18 20S6 36 6 24z"/><path d="M24 14v20M14 24h20"/></svg>
+          </div>
+          <h3>Private Dining</h3>
+          <p>Exclusive private rooms designed for intimate gatherings and corporate events, with dedicated service and customised menus.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== GALLERY SECTION ========== -->
+  <section class="gallery" id="gallery">
+    <div class="gallery-container">
+      <span class="section-label">Gallery</span>
+      <h2 class="section-title">Visual<br>Indulgence</h2>
+      <div class="gallery-grid">
+        <div class="gallery-item gallery-item--wide">
+          <img src="assets/gallery-1.jpg" alt="Grilled premium beef" loading="lazy">
+        </div>
+        <div class="gallery-item">
+          <img src="assets/gallery-2.jpg" alt="Korean side dishes banchan" loading="lazy">
+        </div>
+        <div class="gallery-item">
+          <img src="assets/gallery-3.jpg" alt="Restaurant interior" loading="lazy">
+        </div>
+        <div class="gallery-item gallery-item--tall">
+          <img src="assets/gallery-4.jpg" alt="Soju cocktails" loading="lazy">
+        </div>
+        <div class="gallery-item gallery-item--wide">
+          <img src="assets/gallery-5.jpg" alt="Charcoal grill action" loading="lazy">
+        </div>
+        <div class="gallery-item">
+          <img src="assets/gallery-6.jpg" alt="Dining atmosphere" loading="lazy">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== BOOKING SECTION ========== -->
+  <section class="booking" id="booking">
+    <div class="booking-container">
+      <span class="section-label">Reservations</span>
+      <h2 class="section-title">Reserve<br>Your Table</h2>
+      <form class="booking-form" id="bookingForm">
+        <div class="form-row">
+          <div class="form-group">
+            <label for="bookName">Full Name</label>
+            <input type="text" id="bookName" placeholder="Your name" required>
+          </div>
+          <div class="form-group">
+            <label for="bookEmail">Email</label>
+            <input type="email" id="bookEmail" placeholder="your@email.com" required>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="bookDate">Date</label>
+            <input type="date" id="bookDate" required>
+          </div>
+          <div class="form-group">
+            <label for="bookTime">Time</label>
+            <select id="bookTime" required>
+              <option value="">Select time</option>
+              <option>12:00 PM</option>
+              <option>12:30 PM</option>
+              <option>1:00 PM</option>
+              <option>1:30 PM</option>
+              <option>5:00 PM</option>
+              <option>5:30 PM</option>
+              <option>6:00 PM</option>
+              <option>6:30 PM</option>
+              <option>7:00 PM</option>
+              <option>7:30 PM</option>
+              <option>8:00 PM</option>
+              <option>8:30 PM</option>
+              <option>9:00 PM</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-row">
+          <div class="form-group">
+            <label for="bookGuests">Guests</label>
+            <select id="bookGuests" required>
+              <option value="">Number of guests</option>
+              <option>1</option><option>2</option><option>3</option><option>4</option>
+              <option>5</option><option>6</option><option>7</option><option>8</option>
+              <option>9</option><option>10+</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label for="bookLocation">Location</label>
+            <select id="bookLocation" required>
+              <option value="melbourne">Melbourne</option>
+              <option value="sydney">Sydney</option>
+              <option value="rhodes">Rhodes</option>
+              <option value="brisbane">Brisbane</option>
+            </select>
+          </div>
+        </div>
+        <div class="form-group">
+          <label for="bookNotes">Special Requests</label>
+          <textarea id="bookNotes" placeholder="Dietary requirements, celebrations, seating preferences..." rows="3"></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary btn-block">Confirm Reservation</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer" id="location">
+    <div class="footer-container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <span class="brand-name">BORNGA</span>
+          <span class="brand-tagline">ORIGINAL KOREAN TASTE</span>
+          <p class="footer-desc">Premium Korean BBQ dining experience. Authentic heritage, elite cuts, modern craft.</p>
+          <div class="footer-social">
+            <a href="https://instagram.com" aria-label="Instagram" target="_blank" rel="noopener">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="5"/><circle cx="17.5" cy="6.5" r="1.5"/></svg>
+            </a>
+            <a href="https://facebook.com" aria-label="Facebook" target="_blank" rel="noopener">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 2h-3a5 5 0 00-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 011-1h3z"/></svg>
+            </a>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <h4>Hours</h4>
+          <ul class="footer-list">
+            <li>Mon – Thu: 12:00 – 10:00 PM</li>
+            <li>Fri – Sat: 12:00 – 11:00 PM</li>
+            <li>Sunday: 12:00 – 9:30 PM</li>
+          </ul>
+        </div>
+
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <ul class="footer-list">
+            <li><a href="tel:+61390001234">+61 3 9000 1234</a></li>
+            <li><a href="mailto:melbourne@bornga.com.au">melbourne@bornga.com.au</a></li>
+            <li>123 Flinders Lane<br>Melbourne VIC 3000</li>
+          </ul>
+        </div>
+
+        <div class="footer-col footer-map">
+          <h4>Find Us</h4>
+          <div class="map-embed">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3152.0!2d144.9631!3d-37.8136!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2sMelbourne+CBD!5e0!3m2!1sen!2sau!4v1"
+              width="100%" height="200" style="border:0; border-radius:8px;" allowfullscreen="" loading="lazy"
+              referrerpolicy="no-referrer-when-downgrade"
+              title="Bornga Melbourne location">
+            </iframe>
+          </div>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 Bornga. All rights reserved.</p>
+        <p class="agency-credit">Designed by <strong>Your Agency</strong></p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ========== LIGHTBOX ========== -->
+  <div class="lightbox" id="lightbox">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Close">&times;</button>
+    <button class="lightbox-nav lightbox-prev" id="lightboxPrev" aria-label="Previous">&#8249;</button>
+    <button class="lightbox-nav lightbox-next" id="lightboxNext" aria-label="Next">&#8250;</button>
+    <img class="lightbox-img" id="lightboxImg" src="" alt="">
+    <div class="lightbox-counter" id="lightboxCounter"></div>
+  </div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
