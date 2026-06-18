@@ -244,22 +244,22 @@ document.addEventListener('DOMContentLoaded', () => {
     {
       id: 15, category: 'drinks', title: 'Charcoal Old Fashioned',
       price: '$22', desc: 'Activated charcoal-infused bourbon with smoked maple and Angostura bitters.',
-      tags: ['Signature', 'Smoky'], image: 'assets/menu-oldfashioned.jpg'
+      tags: ['Signature', 'Smoky'], image: 'assets/menu-chamisul.jpg'
     },
     {
       id: 16, category: 'drinks', title: 'Yuzu Highball',
       price: '$16', desc: 'Japanese whisky, yuzu cordial, and sparkling soda over hand-cut ice.',
-      tags: ['Light', 'Citrus'], image: 'assets/menu-highball.jpg'
+      tags: ['Light', 'Citrus'], image: 'assets/menu-sojumojito.jpg'
     },
     {
       id: 17, category: 'drinks', title: 'Makgeolli Flight',
       price: '$28', desc: 'Three artisan Korean rice wines — traditional, peach, and chestnut.',
-      tags: ['Flight', 'Artisan'], image: 'assets/menu-makgeolli.jpg'
+      tags: ['Flight', 'Artisan'], image: 'assets/menu-chamisul.jpg'
     },
     {
       id: 18, category: 'drinks', title: 'Tiger Beer',
       price: '$10', desc: 'Ice-cold Tiger Beer, the perfect pairing for Korean BBQ.',
-      tags: ['Beer', 'Classic'], image: 'assets/menu-tiger.jpg'
+      tags: ['Beer', 'Classic'], image: 'assets/menu-sojumojito.jpg'
     }
   ];
 
